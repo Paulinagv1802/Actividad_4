@@ -1,0 +1,5 @@
+Línea 1: Bienvenidos al laboratorio de Programación Orientada a Objetos.
+Línea 2: Estás ejecutando con éxito el código de lectura de archivos en Python.
+Línea 3: Universidad Nacional de Colombia - Sede Medellín.
+Línea 4: Fecha de la práctica: Junio de 2026.
+Línea 5: ¡Fin del archivo de prueba de lectura exitoso!
